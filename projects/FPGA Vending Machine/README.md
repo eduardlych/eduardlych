@@ -1,6 +1,6 @@
 # FPGA vending machine
 
-> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/fpga-digital-design/tree/main/vending-machine). This copy preserves the original portfolio links.
+> [Open the maintained project and its automated checks](https://github.com/eduardlych/fpga-digital-design/tree/main/vending-machine). This copy preserves the original portfolio links.
 
 **Digital Electronics 2 · DTU 02139 · Group 12 · May 2024**  
 Chisel / Scala · Verilog · Basys 3 · ChiselTest · Icarus Verilog
@@ -24,8 +24,8 @@ This new interactive model processes one transaction at a time. Use the RTL test
 From an existing checkout, change into this folder. To fetch just this project and the case from the profile repository, use Git sparse checkout.
 
 ```sh
-git clone --filter=blob:none --sparse https://github.com/DoubelKiller/DoubelKiller.git
-cd DoubelKiller
+git clone --filter=blob:none --sparse https://github.com/eduardlych/eduardlych.git
+cd eduardlych
 git sparse-checkout set "projects/FPGA Vending Machine"
 cd "projects/FPGA Vending Machine"
 ```

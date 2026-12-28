@@ -4,6 +4,7 @@ import re
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
+OWNER = "eduardlych"
 PROJECTS = {
     "luna-mobile-robot",
     "keyboard-robot-vision",
@@ -12,6 +13,7 @@ PROJECTS = {
     "fpga-digital-design",
     "wind-turbine-control",
 }
+OWNED_REPOS = PROJECTS | {OWNER, "Lab3-Digital"}
 
 
 def links(doc):
@@ -25,7 +27,8 @@ def main():
     errors = []
     featured = set()
     checked = 0
-    docs = [profile, *sorted((ROOT / "projects").rglob("*.md"))]
+    projects = ROOT / "projects"
+    docs = [profile, *sorted(projects.rglob("*.md")), *sorted(projects.rglob("*.html"))]
     for doc in docs:
         for url in links(doc):
             path = unquote(url.path)
@@ -33,13 +36,30 @@ def main():
                 continue
             if not url.netloc:
                 target = doc.parent / path
-            elif url.netloc == "github.com" and path.startswith("/DoubelKiller/"):
+            elif url.netloc in {"github.com", "raw.githubusercontent.com"}:
                 parts = path.strip("/").split("/")
-                if doc == profile and len(parts) >= 2:
-                    featured.add(parts[1])
-                if len(parts) < 5 or parts[1] != "DoubelKiller" or parts[3] != "main":
+                if len(parts) < 2:
                     continue
-                target = ROOT.joinpath(*parts[4:])
+                owner, repo = parts[:2]
+                if repo in OWNED_REPOS and owner != OWNER:
+                    errors.append(f"{doc.relative_to(ROOT)} links to unexpected owner {owner}/{repo}")
+                    continue
+                if owner != OWNER:
+                    continue
+                if doc == profile:
+                    featured.add(repo)
+                if repo != OWNER:
+                    continue
+
+                # The profile repository has the same name as its owner.
+                if url.netloc == "raw.githubusercontent.com" and parts[2:3] == ["main"]:
+                    target = ROOT.joinpath(*parts[3:])
+                elif parts[2:4] in (["blob", "main"], ["tree", "main"]):
+                    target = ROOT.joinpath(*parts[4:])
+                elif parts[2:4] == ["actions", "workflows"]:
+                    target = ROOT.joinpath(".github", "workflows", *parts[4:])
+                else:
+                    continue
             else:
                 continue
             checked += 1
@@ -49,7 +69,7 @@ def main():
         errors.append("Missing project links: " + ", ".join(sorted(PROJECTS - featured)))
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"Checked {checked} local paths in {len(docs)} documents and all six project references.")
+    print(f"Checked {checked} local paths in {len(docs)} documents and all {len(PROJECTS)} project references.")
 
 
 if __name__ == "__main__":

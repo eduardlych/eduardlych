@@ -1,6 +1,6 @@
 # DTU Roadrunners · EcoCar rear lights
 
-> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/ecocar-electronics). This copy preserves the original portfolio links.
+> [Open the maintained project and its automated checks](https://github.com/eduardlych/ecocar-electronics). This copy preserves the original portfolio links.
 
 **Electrical Engineering Project · DTU 34720 · Spring 2025**
 

@@ -1,6 +1,6 @@
 # RegBot · Stopping at half a metre
 
-> [Open the maintained project and its automated checks](https://github.com/DoubelKiller/regbot-control-systems/tree/main/position). This copy preserves the original portfolio links.
+> [Open the maintained project and its automated checks](https://github.com/eduardlych/regbot-control-systems/tree/main/position). This copy preserves the original portfolio links.
 
 **DTU 34721 · Linear Control Design 1** &nbsp; / &nbsp; System identification, MATLAB, Simulink, hardware testing
 

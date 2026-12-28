@@ -1,6 +1,6 @@
 # Space Adventures
 
-**[Eduard Lych](https://github.com/DoubelKiller/DoubelKiller/blob/main/README.md) · Embedded C · Technical University of Denmark · DTU 30010 · January 2024**
+**[Eduard Lych](https://github.com/eduardlych/eduardlych/blob/main/README.md) · Embedded C · Technical University of Denmark · DTU 30010 · January 2024**
 
 Our team built a bare-metal arcade game for the [NUCLEO-F302R8](https://github.com/mammuen/space-invaders/blob/5bfd8845b37bf1ec0cad4b2dcca16004a9515e5a/STM32F302R8TX_FLASH.ld#L5-L7). Players steer a ship and fire at enemies. The STM32 runs the game and draws the playfield on a serial terminal. A separate LCD shows the player’s status.
 
@@ -10,7 +10,7 @@ I wrote the asteroid module, packed five digital joystick signals into a single 
 
 [Team repository](https://github.com/mammuen/space-invaders) · [Reviewed revision, 19 January 2024](https://github.com/mammuen/space-invaders/tree/5bfd8845b37bf1ec0cad4b2dcca16004a9515e5a) · [Respawn change](https://github.com/mammuen/space-invaders/commit/56fd64b72475d814fec183326fd3e34097cac16b)
 
-[Standalone regression test](../checks/space-adventures.sh) · [GitHub Actions](https://github.com/DoubelKiller/DoubelKiller/actions/workflows/ci.yml)
+[Standalone regression test](../checks/space-adventures.sh) · [GitHub Actions](https://github.com/eduardlych/eduardlych/actions/workflows/ci.yml)
 
 To compare the two revisions with GCC from the root of this portfolio, run
 
@@ -104,7 +104,7 @@ I built the [first menu](https://github.com/mammuen/space-invaders/commit/255a51
 
 | Contributor | Selected work supported by the commit history |
 | --- | --- |
-| **Eduard Lych · [@DoubelKiller](https://github.com/DoubelKiller)** | [Digital input](https://github.com/mammuen/space-invaders/commit/61b6caa3e1f262f005f635401353f378ec552000), [menu navigation](https://github.com/mammuen/space-invaders/commit/1196b85a023201dc7f41aa7e9c2c83df12fc35bb), [asteroid lifecycle and rendering](https://github.com/mammuen/space-invaders/commit/3063ab7325978ce543a8a523e1a5908476f6ee7f), [respawn and spacing](https://github.com/mammuen/space-invaders/commit/56fd64b72475d814fec183326fd3e34097cac16b), [round score](https://github.com/mammuen/space-invaders/commit/2720d77ad2d463e74224d8505ee77bce8d4e2fe2). |
+| **Eduard Lych · [@eduardlych](https://github.com/eduardlych)** | [Digital input](https://github.com/mammuen/space-invaders/commit/61b6caa3e1f262f005f635401353f378ec552000), [menu navigation](https://github.com/mammuen/space-invaders/commit/1196b85a023201dc7f41aa7e9c2c83df12fc35bb), [asteroid lifecycle and rendering](https://github.com/mammuen/space-invaders/commit/3063ab7325978ce543a8a523e1a5908476f6ee7f), [respawn and spacing](https://github.com/mammuen/space-invaders/commit/56fd64b72475d814fec183326fd3e34097cac16b), [round score](https://github.com/mammuen/space-invaders/commit/2720d77ad2d463e74224d8505ee77bce8d4e2fe2). |
 | [@mammuen](https://github.com/mammuen) | [Player module and movement](https://github.com/mammuen/space-invaders/commit/9b12b1fa85969b92499150b5127c446a68f535f7) and [starfield rendering](https://github.com/mammuen/space-invaders/commit/4b5249b3bb5b38c9df148e2721e6d3e37f37f2e1). |
 | [@markuskjeldsen](https://github.com/markuskjeldsen) | [TIM15 setup](https://github.com/mammuen/space-invaders/commit/c057446f46f40b93e579d9de5e3fa33b64c9098e), [LCD status](https://github.com/mammuen/space-invaders/commit/c2aa7ef7d22cb41a17a8c545eb972fc137f4081a), [ADC controls and collision handling](https://github.com/mammuen/space-invaders/commit/9109ad7405454c72669b2102aeb6f0ae1cbcf9f2), [power-up placement](https://github.com/mammuen/space-invaders/commit/11519436f2ecdaaea8905ca94bfa78d472af9afe), [replay difficulty](https://github.com/mammuen/space-invaders/commit/7b4b47cf5e46d26f5fe6eed5cd3df6e20f1ce805) and [flash high score](https://github.com/mammuen/space-invaders/commit/d621a2fd3139cab754104f514112c067f5710cee). |
 
