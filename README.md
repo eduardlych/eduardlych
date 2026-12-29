@@ -1,16 +1,20 @@
-# Eduard Lych · Control systems and robotics
+# Eduard Lych
 
-I’m an MSc Electrical Engineering student at the Technical University of Denmark (DTU), specialising in automation and robot technology. I tune feedback controllers in MATLAB and Simulink, write C++ firmware for robots and use Python to compare models with measurements.
+**Advanced Control · Model Predictive Control · State Estimation**
 
-**Looking for a student assistant role in the Copenhagen area · 15–20 hours per week**  
-[One-page CV](./Eduard-Lych-CV.pdf) · [Contact me through a public GitHub issue](https://github.com/eduardlych/eduardlych/issues/new) · Please leave personal details out of issues.
+I’m an MSc student in Electrical Engineering at the Technical University of Denmark (DTU), specialising in Automation and Robot Technology. I expect to graduate in June 2028. I design feedback controllers in MATLAB and Simulink, implement them on mobile robots in C++ and use Python to compare simulations with measurements.
+
+Looking for a part-time role in control engineering in **Greater Copenhagen, 15–20 hours per week**.
+
+[**CV in English (PDF, 2 pages)**](./Eduard-Lych-CV.pdf) · [Contact me through a public GitHub issue](https://github.com/eduardlych/eduardlych/issues/new) · Please leave personal details out of issues.
 
 ## Selected projects
 
 | Project | What I tested | What changed |
 | --- | --- | --- |
-| [5 MW wind turbine](https://github.com/eduardlych/wind-turbine-control) · Individual BSc thesis | I compared two PI pitch tunings on a flexible-tower model. | Across three simulations, the frequency-domain design cut RMS speed error by **55–69%** and increased pitch travel by **18–26%**. [40 more wind inputs](https://github.com/eduardlych/wind-turbine-control#follow-up-study-with-40-new-wind-inputs) |
-| [Luna 44](https://github.com/eduardlych/luna-mobile-robot) · Embedded control | I identified the motor dynamics, tuned the PI loops and compared stopping at corners with turning while moving. | **10.79 → 9.20 s** in one floor run per strategy. Peak deviation from the marking increased by **1.2 mm** in odometry. [Watch the turn](https://github.com/eduardlych/luna-mobile-robot#watch-the-first-corner) |
+| [5 MW wind turbine](https://github.com/eduardlych/wind-turbine-control) · Individual BSc thesis | I simulated two fixed PI tunings on a flexible-tower model using the [same 40 wind profiles](https://github.com/eduardlych/wind-turbine-control/blob/main/results/wind-sweep.csv). | Compared with the numerically tuned PI, the frequency-domain design reduced RMS rotor speed error by **63.5%** and increased pitch travel by **26.0%** (median paired changes). Peak tower displacement increased in 39 of 40 pairs. |
+| Four coupled tanks · DTU 02619, team project | We simulated linear MPC with and without pump flow limits, solving the constrained quadratic program in Python. | For a **10%** step in the level setpoint, pump saturation increased the tracking error. |
+| [Luna 44](https://github.com/eduardlych/luna-mobile-robot) · Embedded control | I implemented wheel-speed and turn-rate PI control in C++ on a Teensy 4.1 and compared two cornering strategies. | Rolling turns took **9.20 s** versus **10.79 s** with stops in one [floor trial per strategy](https://github.com/eduardlych/luna-mobile-robot/blob/main/analysis/floor_tests.csv). Peak deviation from the marking increased by **1.2 mm** in odometry. [Watch the turn](https://github.com/eduardlych/luna-mobile-robot#watch-the-first-corner) |
 | [Keyboard robot](https://github.com/eduardlych/keyboard-robot-vision) · Team project | I calibrated the wrist camera and wrote the code that maps keys to joint angles. A fitted grid locates keys with obscured labels. | The estimated shift for H was **20.32 mm** for a measured **20 mm** move. Both photos also informed calibration. [Replay the photos](https://github.com/eduardlych/keyboard-robot-vision#run-the-demo) |
 
 **Try a project without hardware.** Run `python3 replay.py` in the turbine repository or `make check` in Luna with Python 3 and a C++17 compiler. The [vision demo](https://github.com/eduardlych/keyboard-robot-vision#run-the-demo) also needs Tesseract and the listed Python packages.
