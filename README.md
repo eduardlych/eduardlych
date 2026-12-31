@@ -8,6 +8,12 @@ Looking for a part-time role in control engineering in **Greater Copenhagen, 15�
 
 [**CV in English (PDF, 2 pages)**](./Eduard-Lych-CV.pdf) · [Contact me through a public GitHub issue](https://github.com/eduardlych/eduardlych/issues/new) · Please leave personal details out of issues.
 
+## Software I maintain
+
+**[Wind turbine control](https://github.com/eduardlych/wind-turbine-control)** · I turned my BSc work into a Python experiment for students without MATLAB. You can compare your own PI gains with two reference designs and export the results as CSV or JSON. I test the Python implementation against the original Simulink results and [document where they differ](https://github.com/eduardlych/wind-turbine-control/blob/main/EXPERIMENTS.md#where-the-simulations-differ). The Python code and tests are MIT licensed.
+
+**[WorldProtect](https://www.curseforge.com/hytale/mods/worldprotect)** · I develop this Hytale server plugin under the name **Elych**. Server owners use it to manage land claims and permissions. CurseForge recorded **2,900+ downloads** by December 2026. For [version 1.21.3](https://www.curseforge.com/hytale/mods/worldprotect/files/10630588), I worked on permission changes during active interactions, backup recovery and automated regression tests across four server versions.
+
 ## Selected projects
 
 | Project | What I tested | What changed |
@@ -17,7 +23,7 @@ Looking for a part-time role in control engineering in **Greater Copenhagen, 15�
 | [Luna 44](https://github.com/eduardlych/luna-mobile-robot) · Embedded control | I implemented wheel-speed and turn-rate PI control in C++ on a Teensy 4.1 and compared two cornering strategies. | Rolling turns took **9.20 s** versus **10.79 s** with stops in one [floor trial per strategy](https://github.com/eduardlych/luna-mobile-robot/blob/main/analysis/floor_tests.csv). Peak deviation from the marking increased by **1.2 mm** in odometry. [Watch the turn](https://github.com/eduardlych/luna-mobile-robot#watch-the-first-corner) |
 | [Keyboard robot](https://github.com/eduardlych/keyboard-robot-vision) · Team project | I calibrated the wrist camera and wrote the code that maps keys to joint angles. A fitted grid locates keys with obscured labels. | The estimated shift for H was **20.32 mm** for a measured **20 mm** move. Both photos also informed calibration. [Replay the photos](https://github.com/eduardlych/keyboard-robot-vision#run-the-demo) |
 
-**Try a project without hardware.** Run `python3 replay.py` in the turbine repository or `make check` in Luna with Python 3 and a C++17 compiler. The [vision demo](https://github.com/eduardlych/keyboard-robot-vision#run-the-demo) also needs Tesseract and the listed Python packages.
+**Try a project without hardware.** Run `python3 benchmark.py steps` in the turbine repository or `make check` in Luna with Python 3 and a C++17 compiler. The [vision demo](https://github.com/eduardlych/keyboard-robot-vision#run-the-demo) also needs Tesseract and the listed Python packages.
 
 ## More work with teams
 
