@@ -12,7 +12,9 @@ Looking for a part-time role in control engineering in **Greater Copenhagen, 15�
 
 **[Wind turbine control](https://github.com/eduardlych/wind-turbine-control)** · I turned my BSc work into a Python experiment for students without MATLAB. You can compare your own PI gains with two reference designs and export the results as CSV or JSON. I test the Python implementation against the original Simulink results and [document where they differ](https://github.com/eduardlych/wind-turbine-control/blob/main/EXPERIMENTS.md#where-the-simulations-differ). The Python code and tests are MIT licensed.
 
-**[WorldProtect](https://www.curseforge.com/hytale/mods/worldprotect)** · I develop this Hytale server plugin under the name **Elych**. Server owners use it to manage land claims and permissions. CurseForge recorded **2,900+ downloads** by December 2026. For [version 1.21.3](https://www.curseforge.com/hytale/mods/worldprotect/files/10630588), I worked on permission changes during active interactions, backup recovery and automated regression tests across four server versions.
+**[WorldProtect](https://github.com/eduardlych/WorldProtect-Hytale)** · [Download on CurseForge](https://www.curseforge.com/hytale/mods/worldprotect) · [LGPL-3.0-or-later](https://github.com/eduardlych/WorldProtect-Hytale/blob/main/NOTICE.md)
+
+I develop this Hytale server plugin under the name **Elych**. Server owners use it to manage land claims and permissions. CurseForge recorded **2,900+ downloads** by December 2026. For [version 1.21.3](https://www.curseforge.com/hytale/mods/worldprotect/files/10630588), I worked on permission changes during active interactions, backup recovery and automated regression tests across four server versions.
 
 ## Selected projects
 
